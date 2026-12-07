@@ -1,0 +1,150 @@
+{
+ "config": {
+  "model_id": "Qwen/Qwen3-0.6B",
+  "contracts": [
+   "tool"
+  ],
+  "r": 70,
+  "alpha": 140,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "v_proj"
+  ],
+  "lr": 0.0002,
+  "epochs": 1.0,
+  "effective_batch": 8,
+  "batch_size": null,
+  "max_length": 1536,
+  "warmup_steps": 10,
+  "seed": 21,
+  "max_rows": null,
+  "out": "adapters/bonus-qv-r70",
+  "data": null,
+  "mask": "last"
+ },
+ "device": {
+  "device": "cuda",
+  "precision": "fp16",
+  "note": "Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)"
+ },
+ "dataset": {
+  "read": 1058,
+  "after_verdict_filter": 782,
+  "after_dedupe": 727,
+  "rows": 1040,
+  "tokens": 1118648,
+  "supervised_tokens": 34400,
+  "supervised_share": 0.0308
+ },
+ "trainable_params": 10035200,
+ "total_params": 606085120,
+ "steps": 130,
+ "wall_s": 571.1,
+ "loss_log": [
+  {
+   "step": 5,
+   "loss": 0.6354
+  },
+  {
+   "step": 10,
+   "loss": 0.3091
+  },
+  {
+   "step": 15,
+   "loss": 0.1974
+  },
+  {
+   "step": 20,
+   "loss": 0.0842
+  },
+  {
+   "step": 25,
+   "loss": 0.0578
+  },
+  {
+   "step": 30,
+   "loss": 0.0298
+  },
+  {
+   "step": 35,
+   "loss": 0.0159
+  },
+  {
+   "step": 40,
+   "loss": 0.0283
+  },
+  {
+   "step": 45,
+   "loss": 0.0437
+  },
+  {
+   "step": 50,
+   "loss": 0.0221
+  },
+  {
+   "step": 55,
+   "loss": 0.0216
+  },
+  {
+   "step": 60,
+   "loss": 0.0072
+  },
+  {
+   "step": 65,
+   "loss": 0.016
+  },
+  {
+   "step": 70,
+   "loss": 0.0088
+  },
+  {
+   "step": 75,
+   "loss": 0.0051
+  },
+  {
+   "step": 80,
+   "loss": 0.0101
+  },
+  {
+   "step": 85,
+   "loss": 0.018
+  },
+  {
+   "step": 90,
+   "loss": 0.0203
+  },
+  {
+   "step": 95,
+   "loss": 0.0021
+  },
+  {
+   "step": 100,
+   "loss": 0.0025
+  },
+  {
+   "step": 105,
+   "loss": 0.0017
+  },
+  {
+   "step": 110,
+   "loss": 0.005
+  },
+  {
+   "step": 115,
+   "loss": 0.0022
+  },
+  {
+   "step": 120,
+   "loss": 0.0083
+  },
+  {
+   "step": 125,
+   "loss": 0.0026
+  },
+  {
+   "step": 130,
+   "loss": 0.0039
+  }
+ ]
+}

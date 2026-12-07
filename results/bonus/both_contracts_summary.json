@@ -1,0 +1,66 @@
+{
+ "train_rows": 1407,
+ "supervised_tokens": 46029,
+ "supervised_share": 0.0376,
+ "trainable_params": 10092544,
+ "steps": 176,
+ "wall_s": 866.0,
+ "loss_start": {
+  "step": 5,
+  "loss": 0.8046
+ },
+ "loss_end": {
+  "step": 175,
+  "loss": 0.0008
+ },
+ "tool_zero": {
+  "tool_only_adapter": {
+   "pass1": 0.9722,
+   "pass_k": 0.9667,
+   "format": 1.0,
+   "tokens_per_solved": 3449
+  },
+  "both_adapter": {
+   "pass1": 0.9722,
+   "pass_k": 0.9667,
+   "format": 1.0,
+   "tokens_per_solved": 3449
+  }
+ },
+ "sql": {
+  "base_zero": {
+   "pass1": 0.0,
+   "pass_k": 0.0,
+   "format": 0.0,
+   "tokens_per_solved": null
+  },
+  "base_few": {
+   "pass1": 0.2778,
+   "pass_k": 0.1667,
+   "format": 0.6722,
+   "tokens_per_solved": 1816
+  },
+  "tool_only_adapter_few": {
+   "pass1": 0.2278,
+   "pass_k": 0.1167,
+   "format": 0.7722,
+   "tokens_per_solved": 2237
+  },
+  "both_adapter_zero": {
+   "pass1": 0.9611,
+   "pass_k": 0.95,
+   "format": 1.0,
+   "tokens_per_solved": 302
+  },
+  "both_adapter_few": {
+   "pass1": 0.7667,
+   "pass_k": 0.75,
+   "format": 1.0,
+   "tokens_per_solved": 666
+  }
+ },
+ "same_task_ids": {
+  "tool": true,
+  "sql": true
+ }
+}
